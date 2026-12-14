@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison Valoir — Modern Tailoring &amp; Timeless Wardrobe</title>
+  <meta name="description" content="Maison Valoir crafts considered tailoring, coats and accessories in noble fibres and limited runs — pieces made to be kept for a lifetime.">
+  <meta name="theme-color" content="#17150F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2317150F'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='42' fill='%23F4F0E8' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ ANNOUNCEMENT + HEADER ============ -->
+  <div class="site-top" id="siteTop">
+    <div class="announce" aria-label="Store announcements">
+      <div class="announce__track">
+        <p class="announce__msg is-active">Complimentary shipping on orders over $300</p>
+        <p class="announce__msg">The Winter Edit — new arrivals now live</p>
+        <p class="announce__msg">30-day returns &amp; complimentary exchanges</p>
+      </div>
+    </div>
+
+    <header class="header" id="header">
+      <div class="header__inner container">
+        <button class="icon-btn header__menu" id="menuOpen" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5h16M4 15.5h11"/></svg>
+        </button>
+
+        <a class="logo" href="#top" aria-label="Maison Valoir — home">
+          <span class="logo__pre">Maison</span>
+          <span class="logo__main">Valoir</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="#collection" data-filter-link="all">New In</a>
+          <a href="#collection" data-filter-link="women">Women</a>
+          <a href="#collection" data-filter-link="men">Men</a>
+          <a href="#collection" data-filter-link="accessories">Accessories</a>
+          <a href="#atelier">The Atelier</a>
+        </nav>
+
+        <div class="header__actions">
+          <button class="icon-btn" id="searchOpen" type="button" aria-label="Search the collection" aria-controls="searchPanel">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+          </button>
+          <button class="icon-btn" id="wishOpen" type="button" aria-label="View saved pieces" aria-controls="collection">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.3-4.5-7.3-9.9A4.2 4.2 0 0 1 12 7.7a4.2 4.2 0 0 1 7.3 2.7c0 5.4-7.3 9.9-7.3 9.9Z"/></svg>
+            <span class="count-badge" id="wishCount" hidden>0</span>
+          </button>
+          <button class="icon-btn" id="bagOpen" type="button" aria-label="Open shopping bag" aria-controls="bagDrawer">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l1 11.5h-15l1-11.5Z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>
+            <span class="count-badge" id="bagCount" hidden>0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-roledescription="carousel" aria-label="Featured collections">
+      <div class="hero__slides">
+
+        <article class="hero__slide hero__slide--1 is-active" data-caption="Milano — The City Overcoat" aria-roledescription="slide" aria-label="1 of 3">
+          <img class="hero__img" src="assets/img/hero-1.jpg" alt="A woman in a powder-blue belted overcoat, silk scarf and white boots stands before the Duomo in Milan" width="1400" height="2100" fetchpriority="high">
+          <div class="hero__content container">
+            <p class="hero__eyebrow">The Winter Edit — 2026</p>
+            <h1 class="hero__title">Dressed in<br><em>quiet confidence.</em></h1>
+            <p class="hero__text">Considered tailoring and noble fabrics, cut for a life well lived.</p>
+            <div class="hero__cta">
+              <a class="btn btn--light" href="#collection" data-filter-link="all"><span>Explore the Collection</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></svg></a>
+              <a class="link-arrow" href="#atelier">Discover the Atelier</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero__slide hero__slide--2" data-caption="Bordeaux — The Winter Coat" aria-roledescription="slide" aria-label="2 of 3">
+          <img class="hero__img" src="assets/img/hero-2.jpg" alt="A woman in a burgundy wool coat and sunglasses carrying shopping bags on a sunlit street" width="1400" height="933" loading="lazy">
+          <div class="hero__content container">
+            <p class="hero__eyebrow">The Outerwear Collection</p>
+            <p class="hero__title">Warmth, refined<br><em>to an art.</em></p>
+            <p class="hero__text">Sculpted coats and layered knits in wool, cashmere and silk — made for the coldest, most elegant months.</p>
+            <div class="hero__cta">
+              <a class="btn btn--light" href="#collection" data-filter-link="women"><span>Shop the Collection</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero__slide hero__slide--3" data-caption="The Aurelia — Double-Faced Wool" aria-roledescription="slide" aria-label="3 of 3">
+          <img class="hero__img" src="assets/img/coat-blush.jpg" alt="A woman in a soft blush wool overcoat and paisley silk scarf walking through an arched stone colonnade" width="1400" height="2100" loading="lazy">
+          <div class="hero__content container">
+            <p class="hero__eyebrow">Icon Series — N° 07</p>
+            <p class="hero__title">A coat that<br><em>carries the room.</em></p>
+            <p class="hero__text">The Aurelia, cut from double-faced Italian wool and finished entirely by hand. In limited numbers this season.</p>
+            <div class="hero__cta">
+              <button class="btn btn--light" type="button" data-quickview="aurelia-wool-coat"><span>Discover the Aurelia Coat</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="hero__footer container">
+        <div class="hero__meta">
+          <span class="hero__count"><b id="heroCurrent">01</b><i>/</i><span id="heroTotal">03</span></span>
+          <span class="hero__caption" id="heroCaption">Milano — The City Overcoat</span>
+        </div>
+        <div class="hero__dots" role="group" aria-label="Choose a featured collection">
+          <button class="hero__dot is-active" type="button" aria-pressed="true" aria-label="Slide 1: The Winter Edit"></button>
+          <button class="hero__dot" type="button" aria-pressed="false" aria-label="Slide 2: The Outerwear Collection"></button>
+          <button class="hero__dot" type="button" aria-pressed="false" aria-label="Slide 3: Icon Series — The Aurelia"></button>
+        </div>
+        <div class="hero__nav">
+          <button type="button" id="heroPrev" aria-label="Previous slide"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M10.5 6.5L5 12l5.5 5.5"/></svg></button>
+          <button type="button" id="heroNext" aria-label="Next slide"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRESS ============ -->
+    <section class="press" aria-label="As featured in">
+      <div class="press__inner container">
+        <span class="press__label">As featured in</span>
+        <ul class="press__logos">
+          <li class="p-vogue">Vogue</li>
+          <li class="p-bazaar">Harper's Bazaar</li>
+          <li class="p-elle">Elle</li>
+          <li class="p-gq">GQ</li>
+          <li class="p-monocle">Monocle</li>
+          <li class="p-esquire">Esquire</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ THE EDITS ============ -->
+    <section class="section edits" id="edits">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Curated for you</p>
+          <h2 class="section-title">The season's <em>edits</em></h2>
+          <p class="section-lede">Three perspectives on the winter wardrobe — each one considered, each one built to outlast the trend cycle.</p>
+        </header>
+
+        <div class="edits__grid">
+          <a class="edit-card reveal" href="#collection" data-filter-link="women">
+            <figure class="edit-card__media">
+              <img src="assets/img/edit-women.jpg" alt="Knitwear, silk blouses and dresses in warm neutral tones hanging on a boutique rail at golden hour" width="1400" height="933" loading="lazy">
+              <span class="edit-card__num">01</span>
+            </figure>
+            <div class="edit-card__body">
+              <h3 class="edit-card__title">The Women's Edit</h3>
+              <p class="edit-card__desc">Fluid satins, sculpted knits and coats that hold their shape for decades.</p>
+              <span class="edit-card__link">Shop Women <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></svg></span>
+            </div>
+          </a>
+
+          <a class="edit-card reveal edit-card--offset" href="#collection" data-filter-link="men">
+            <figure class="edit-card__media">
+              <img src="assets/img/edit-men.jpg" alt="A man in a midnight-blue tailored suit and tan leather brogues walking through the city" width="1400" height="2100" loading="lazy">
+              <span class="edit-card__num">02</span>
+            </figure>
+            <div class="edit-card__body">
+              <h3 class="edit-card__title">The Men's Edit</h3>
+              <p class="edit-card__desc">Soft-shouldered tailoring, brushed overshirts and leather that ages beautifully.</p>
+              <span class="edit-card__link">Shop Men <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></svg></span>
+            </div>
+          </a>
+
+          <a class="edit-card reveal" href="#collection" data-filter-link="accessories">
+            <figure class="edit-card__media">
+              <img src="assets/img/edit-accessories.jpg" alt="Flat lay of leather boots, a leather belt, a wristwatch, sunglasses and folded knitwear on whitewashed wood" width="1400" height="933" loading="lazy">
+              <span class="edit-card__num">03</span>
+            </figure>
+            <div class="edit-card__body">
+              <h3 class="edit-card__title">The Accessories Edit</h3>
+              <p class="edit-card__desc">Goodyear-welted boots, lambswool scarves and finishing touches made to last.</p>
+              <span class="edit-card__link">Shop Accessories <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COLLECTION ============ -->
+    <section class="section collection" id="collection">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <p class="eyebrow">The Collection</p>
+            <h2 class="section-title">Pieces for the season, <em>and beyond.</em></h2>
+          </div>
+          <p class="section-lede">Small-batch garments finished by hand in family-run ateliers across Italy and Scotland. Complimentary shipping on orders over $300.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter the collection">
+          <button class="filter is-active" type="button" aria-pressed="true" data-filter="all">All <sup></sup></button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="women">Women <sup></sup></button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="men">Men <sup></sup></button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="accessories">Accessories <sup></sup></button>
+          <button class="filter filter--saved" type="button" aria-pressed="false" data-filter="saved">Saved <sup id="savedCount">0</sup></button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+        <p class="sr-only" id="gridStatus" role="status" aria-live="polite"></p>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.3-4.5-7.3-9.9A4.2 4.2 0 0 1 12 7.7a4.2 4.2 0 0 1 7.3 2.7c0 5.4-7.3 9.9-7.3 9.9Z"/></svg>
+          <h3>No saved pieces yet</h3>
+          <p>Tap the heart on any piece to keep it here for later.</p>
+          <button class="btn btn--dark" type="button" id="emptyBrowse"><span>Browse the Collection</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Considered design</span><i class="marquee__dot"></i>
+          <span>Noble fibres</span><i class="marquee__dot"></i>
+          <span>Limited runs</span><i class="marquee__dot"></i>
+          <span>Made to be kept</span><i class="marquee__dot"></i>
+          <span>Hand-finished</span><i class="marquee__dot"></i>
+          <span>Timeless by nature</span><i class="marquee__dot"></i>
+        </div>
+        <div class="marquee__group">
+          <span>Considered design</span><i class="marquee__dot"></i>
+          <span>Noble fibres</span><i class="marquee__dot"></i>
+          <span>Limited runs</span><i class="marquee__dot"></i>
+          <span>Made to be kept</span><i class="marquee__dot"></i>
+          <span>Hand-finished</span><i class="marquee__dot"></i>
+          <span>Timeless by nature</span><i class="marquee__dot"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ ATELIER ============ -->
+    <section class="atelier" id="atelier">
+      <div class="atelier__inner">
+        <figure class="atelier__media reveal">
+          <img src="assets/img/atelier.jpg" alt="Ivory blouses, floral prints and earth-toned garments hanging from a slender branch against a white wall" width="1400" height="933" loading="lazy">
+          <figcaption>Atelier N° 04 — Lake Como, Italy</figcaption>
+        </figure>
+
+        <div class="atelier__content reveal">
+          <p class="eyebrow eyebrow--light">The Atelier</p>
+          <h2 class="section-title">Fewer pieces. <em>Made better.</em> Kept longer.</h2>
+          <p>Maison Valoir began with a simple conviction: a wardrobe should be built, not bought. Each piece is developed over months with our six partner ateliers — many of them family-run for generations — using fibres chosen for how they age, not how they photograph.</p>
+          <p>We produce in limited runs. When a piece is gone, it is gone — until, perhaps, next winter.</p>
+
+          <dl class="atelier__stats">
+            <div><dt>6</dt><dd>Family-run partner ateliers</dd></div>
+            <div><dt>96%</dt><dd>Natural &amp; noble fibres</dd></div>
+            <div><dt>10 yr</dt><dd>Average garment life</dd></div>
+          </dl>
+
+          <p class="atelier__sign">Élise Valoir <span>Founder &amp; Creative Director</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLIENT NOTES ============ -->
+    <section class="section testimonials" id="notes">
+      <div class="container testimonials__inner reveal">
+        <p class="eyebrow eyebrow--center">Client Notes</p>
+        <h2 class="section-title">Worn, loved, <em>and told about.</em></h2>
+
+        <div class="quote-carousel" id="quoteCarousel" aria-roledescription="carousel" aria-label="Client testimonials">
+          <article class="quote-slide is-active">
+            <p class="quote-slide__stars" aria-label="Rated 5 out of 5">★★★★★</p>
+            <blockquote>“The Aurelia coat is the single best piece in my wardrobe. Three winters in, it still looks like the day it arrived.”</blockquote>
+            <cite>Camille R. <span>Paris · Verified Client</span></cite>
+          </article>
+          <article class="quote-slide">
+            <p class="quote-slide__stars" aria-label="Rated 5 out of 5">★★★★★</p>
+            <blockquote>“Unboxing a Valoir order feels like receiving a gift from a very elegant friend. The attention to detail is unmatched.”</blockquote>
+            <cite>James H. <span>London · Verified Client</span></cite>
+          </article>
+          <article class="quote-slide">
+            <p class="quote-slide__stars" aria-label="Rated 5 out of 5">★★★★★</p>
+            <blockquote>“I have worn the Serena jumpsuit to two weddings and a gallery opening. It moves beautifully — and I feel wonderful in it.”</blockquote>
+            <cite>Amara O. <span>New York · Verified Client</span></cite>
+          </article>
+        </div>
+
+        <div class="quote-controls">
+          <button class="quote-arrow" type="button" id="quotePrev" aria-label="Previous testimonial"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M10.5 6.5L5 12l5.5 5.5"/></svg></button>
+          <div class="quote-dots" id="quoteDots"></div>
+          <button class="quote-arrow" type="button" id="quoteNext" aria-label="Next testimonial"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="section newsletter" id="newsletter">
+      <div class="container newsletter__inner reveal">
+        <p class="eyebrow eyebrow--center">The Valoir Letter</p>
+        <h2 class="section-title">Private previews, <em>first.</em></h2>
+        <p class="newsletter__text">Join our list for early access to limited collections and atelier stories — and enjoy 10% off your first order.</p>
+        <form class="newsletter__form" id="newsletterForm" novalidate>
+          <label class="sr-only" for="newsletterEmail">Email address</label>
+          <input id="newsletterEmail" name="email" type="email" placeholder="Your email address" autocomplete="email" required>
+          <button class="newsletter__submit" type="submit">Subscribe <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></svg></button>
+        </form>
+        <p class="newsletter__note" id="newsletterNote">By subscribing you agree to our Privacy Policy. Unsubscribe at any time.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo logo--light" href="#top" aria-label="Maison Valoir — back to top">
+            <span class="logo__pre">Maison</span>
+            <span class="logo__main">Valoir</span>
+          </a>
+          <p>Considered tailoring and timeless essentials, hand-finished in small ateliers across Europe since 2012.</p>
+          <div class="footer__social">
+            <a href="#" data-demo>Instagram</a>
+            <a href="#" data-demo>Pinterest</a>
+            <a href="#" data-demo>Journal</a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-label="Shop">
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="#collection" data-filter-link="all">New Arrivals</a></li>
+            <li><a href="#collection" data-filter-link="women">Women</a></li>
+            <li><a href="#collection" data-filter-link="men">Men</a></li>
+            <li><a href="#collection" data-filter-link="accessories">Accessories</a></li>
+            <li><a href="#" data-demo>Gift Cards</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="The Maison">
+          <h3>The Maison</h3>
+          <ul>
+            <li><a href="#atelier">Our Story</a></li>
+            <li><a href="#atelier">The Ateliers</a></li>
+            <li><a href="#notes">Client Notes</a></li>
+            <li><a href="#" data-demo>Sustainability</a></li>
+            <li><a href="#" data-demo>Careers</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Client Care">
+          <h3>Client Care</h3>
+          <ul>
+            <li><a href="#" data-demo>Contact Concierge</a></li>
+            <li><a href="#" data-demo>Shipping &amp; Delivery</a></li>
+            <li><a href="#" data-demo>Returns &amp; Exchanges</a></li>
+            <li><a href="#" data-demo>Size &amp; Care Guide</a></li>
+            <li><a href="#newsletter">Join the Letter</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Maison Valoir. All rights reserved.</span>
+        <div class="footer__legal">
+          <a href="#" data-demo>Privacy</a>
+          <a href="#" data-demo>Terms</a>
+          <a href="#" data-demo>Cookies</a>
+          <a href="#" data-demo>Accessibility</a>
+        </div>
+        <div class="footer__pay" aria-label="Accepted payment methods">
+          <span>Visa</span><span>Mastercard</span><span>Amex</span><span>PayPal</span><span>Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ OVERLAYS ============ -->
+  <div class="scrim" id="scrim" aria-hidden="true"></div>
+
+  <!-- Mobile menu -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-menu__head">
+      <span class="logo" aria-hidden="true">
+        <span class="logo__pre">Maison</span>
+        <span class="logo__main">Valoir</span>
+      </span>
+      <button class="icon-btn" type="button" data-close aria-label="Close menu">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <ul class="mobile-menu__list">
+      <li><a href="#collection" data-filter-link="all"><i>01</i> New In</a></li>
+      <li><a href="#collection" data-filter-link="women"><i>02</i> Women</a></li>
+      <li><a href="#collection" data-filter-link="men"><i>03</i> Men</a></li>
+      <li><a href="#collection" data-filter-link="accessories"><i>04</i> Accessories</a></li>
+      <li><a href="#edits"><i>05</i> The Edits</a></li>
+      <li><a href="#atelier"><i>06</i> The Atelier</a></li>
+      <li><a href="#notes"><i>07</i> Client Notes</a></li>
+    </ul>
+    <div class="mobile-menu__foot">
+      <p>Client care — concierge@maisonvaloir.com</p>
+      <p>Monday – Saturday, 9am – 7pm CET</p>
+    </div>
+  </nav>
+
+  <!-- Search panel -->
+  <div class="search-panel" id="searchPanel" role="dialog" aria-modal="true" aria-label="Search the collection" aria-hidden="true">
+    <div class="search-panel__inner container">
+      <form class="search-form" id="searchForm" role="search">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <label class="sr-only" for="searchInput">Search products</label>
+        <input id="searchInput" type="search" placeholder="Search the collection…" autocomplete="off" spellcheck="false" data-autofocus>
+        <button class="icon-btn" type="button" data-close aria-label="Close search">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </form>
+      <div class="search-hints">
+        <span>Popular</span>
+        <button type="button" data-search="coat">Coat</button>
+        <button type="button" data-search="satin">Satin</button>
+        <button type="button" data-search="leather">Leather</button>
+        <button type="button" data-search="suit">Suit</button>
+        <button type="button" data-search="wool">Wool</button>
+      </div>
+      <ul class="search-results" id="searchResults"></ul>
+    </div>
+  </div>
+
+  <!-- Bag drawer -->
+  <aside class="drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle" aria-hidden="true">
+    <header class="drawer__head">
+      <h2 class="drawer__title" id="bagTitle">Your Bag <span id="bagTitleCount">(0)</span></h2>
+      <button class="icon-btn" type="button" data-close aria-label="Close bag">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+
+    <div class="drawer__ship" id="shipMeter">
+      <p id="shipMessage">You are <strong>$300</strong> away from complimentary shipping.</p>
+      <div class="ship-bar" aria-hidden="true"><span id="shipFill"></span></div>
+    </div>
+
+    <div class="drawer__body" id="bagItems"></div>
+
+    <div class="drawer__empty" id="bagEmpty" hidden>
+      <span class="drawer__empty-icon">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l1 11.5h-15l1-11.5Z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>
+      </span>
+      <h3>Your bag is empty</h3>
+      <p>Discover the season's considered pieces — each one made in limited numbers.</p>
+      <button class="btn btn--dark" type="button" id="bagEmptyBrowse"><span>Explore the Collection</span></button>
+    </div>
+
+    <footer class="drawer__foot" id="bagFoot" hidden>
+      <div class="drawer__row"><span>Subtotal</span><strong id="bagSubtotal">$0</strong></div>
+      <p class="drawer__note">Shipping and taxes calculated at checkout. Complimentary gift wrapping included with every order.</p>
+      <button class="btn btn--dark btn--block" type="button" id="checkoutBtn"><span>Proceed to Checkout</span></button>
+      <p class="drawer__notice" id="checkoutNote" role="status" hidden>This is a concept storefront — checkout isn't connected.</p>
+      <button class="drawer__continue" type="button" data-close>Continue shopping</button>
+    </footer>
+  </aside>
+
+  <!-- Quick view modal -->
+  <div class="modal" id="quickView" role="dialog" aria-modal="true" aria-labelledby="qvName" aria-hidden="true">
+    <div class="modal__card">
+      <button class="icon-btn modal__close" type="button" data-close aria-label="Close quick view">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+
+      <div class="modal__media">
+        <img id="qvImg" src="assets/img/coat-blush.jpg" alt="" width="700" height="875">
+        <span class="badge" id="qvBadge" hidden></span>
+      </div>
+
+      <div class="modal__info">
+        <p class="eyebrow" id="qvCategory">Women</p>
+        <h2 class="modal__title" id="qvName">—</h2>
+        <p class="modal__price" id="qvPrice">—</p>
+        <p class="modal__desc" id="qvDesc"></p>
+
+        <div class="qv-field">
+          <span class="qv-label">Colour — <em id="qvColorName"></em></span>
+          <div class="swatches" id="qvColors" aria-label="Choose a colour"></div>
+        </div>
+
+        <div class="qv-field">
+          <div class="qv-label-row">
+            <span class="qv-label">Size</span>
+            <button class="qv-guide" type="button" id="sizeGuideBtn" aria-expanded="false" aria-controls="sizeGuide">Size guide</button>
+          </div>
+          <div class="sizes" id="qvSizes" aria-label="Choose a size"></div>
+          <div class="size-guide" id="sizeGuide" hidden>
+            Valoir pieces fit true to size. Between sizes? Size up for coats and knitwear. Our concierge is happy to help at concierge@maisonvaloir.com.
+          </div>
+          <p class="qv-error" id="qvError" role="alert" hidden>Please select a size to continue.</p>
+        </div>
+
+        <button class="btn btn--dark btn--block qv-add" type="button" id="qvAdd"><span>Add to Bag</span><span id="qvAddPrice">$0</span></button>
+
+        <ul class="qv-perks">
+          <li>Complimentary shipping on orders over $300</li>
+          <li>30-day returns &amp; complimentary exchanges</li>
+          <li>Hand-finished in limited quantities</li>
+        </ul>
+
+        <div class="qv-details">
+          <details>
+            <summary>Composition &amp; Care</summary>
+            <p id="qvCare"></p>
+          </details>
+          <details>
+            <summary>Shipping &amp; Returns</summary>
+            <p>Orders are dispatched within 1–2 business days from our Florence studio. Complimentary express shipping on orders over $300; returns are accepted within 30 days in original condition.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M6.5 10.5L12 5l5.5 5.5"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
